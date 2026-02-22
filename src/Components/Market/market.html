@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>vite-project</title>
+        <link rel="stylesheet" href="./CSS/normalize.css" />
+        <link rel="stylesheet" href="./CSS/style.css" />
+        <link rel="stylesheet" href="./CSS/cart.css" />
+    </head>
+    <body>
+        <div id="app">
+            <header>
+                <!-- <button id="profileBtn">Профиль</button> -->
+                <h2 class="username"></h2>
+                <button id="profileBtnOut">Выйти</button>
+                <button id="toggleButton">Корзина</button>
+            </header>
+            <section class="conteinerProducts"></section>
+            <section class="cart">
+                <div class="cart__products"></div>
+                <div class="cart__actions">
+                    <p class="cart__actions__price">
+                        Сумма всей корзины: <span>0</span>р.
+                    </p>
+                    <button class="cart-order">Оформить заказ</button>
+                    <button class="clean-cart">Очистить корзину</button>
+                </div>
+            </section>
+        </div>
+        <section class="overLay" id="loginForm">
+            <form class="loginForm">
+                <h2 class="loginFormTitle">Вход</h2>
+                <label for="loginName">Login:</label>
+                <input
+                    type="text"
+                    id="loginName"
+                    class="formInput"
+                    name="username"
+                />
+                <label for="loginPassword">Password:</label>
+                <input
+                    type="password"
+                    id="loginPassword"
+                    class="formInput"
+                    name="password"
+                />
+                <button class="submit-btn">Подтвердить</button>
+            </form>
+        </section>
+        <section class="overLay" id="orderForm">
+            <form class="overLay__order">
+                <h2 class="overLay__order__title">Оформление заказа</h2>
+                <button type="button" class="overLay__btnClose">
+                    <img src="/src/Assets/img/x.svg" alt="Закрыть" />
+                </button>
+                <label class="overLay__order__label" for="secondName"
+                    >Фамилия
+                    <input
+                        class="overLay__order__input"
+                        type="text"
+                        id="secondName"
+                        name="secondName"
+                        placeholder="Иван Иванов"
+                        required
+                    />
+                </label>
+                <label for="name"
+                    >Имя
+                    <input
+                        class="overLay__order__input"
+                        type="text"
+                        name="name"
+                        placeholder="Иван Иванов"
+                        required
+                    />
+                </label>
+                <label for="telephon"
+                    >Номер телефона
+                    <input
+                        class="overLay__order__input"
+                        type="tel"
+                        name="telephon"
+                        placeholder="Телефон"
+                        required
+                    />
+                </label>
+                <label for="email"
+                    >E-mail
+                    <input
+                        class="overLay__order__input"
+                        type="email"
+                        name="email"
+                        placeholder="example@mail.com"
+                        required
+                    />
+                </label>
+                <label for="address"
+                    >Адрес
+                    <input
+                        class="overLay__order__input"
+                        type="text"
+                        name="address"
+                        placeholder="Адрес доставки"
+                        required
+                    />
+                </label>
+                <button type="submit" class="submit-btn">Оформить заказ</button>
+            </form>
+        </section>
+
+        <!-- Шаблон -->
+
+        <template id="product">
+            <article class="product">
+                <a href="#" class="product__image">
+                    <div class="product__switch image-switch"></div>
+                    <ul
+                        class="product__image-pagination image-pagination"
+                        aria-hidden="true"
+                    ></ul>
+                </a>
+                <h3 class="product__title">
+                    <a href="#"
+                        >Ноутбук Apple MacBook Pro 16 TB i7 2.6/16/512 SSD
+                        SGMVVJ2RU/A</a
+                    >
+                </h3>
+                <div class="product__props">
+                    <span class="product__rating">
+                        <img src="../../Assets/img/star.svg" alt="Picture" />
+                        <span>4.5</span>
+                    </span>
+                    <span class="product__testimonials"
+                        ><span>83</span> отзывов</span
+                    >
+                </div>
+                <div class="product__info">
+                    <span class="product__term"
+                        >Артикул: <span>879876</span></span
+                    >
+                    <span class="product__available"
+                        >В наличии: <span>13</span> шт</span
+                    >
+                </div>
+                <div class="product__price product-price">
+                    <span class="product-price__current"
+                        ><span>190 789</span> ₽</span
+                    >
+                    <span class="product-price__old"
+                        ><span>194 578</span> ₽</span
+                    >
+                </div>
+                <button class="product__btn">Добавить в корзину</button>
+            </article>
+        </template>
+
+        <template id="cart-product">
+            <div class="cart-product">
+                <button class="cart-product__btn-del">
+                    <img src="/src/Assets/img/x.svg" alt="Удалить" />
+                </button>
+                <p class="cart-product__title">Название товара</p>
+                <div class="cart-products__count-container">
+                    <button class="decrement">-</button>
+                    <span>1</span>
+                    <button class="increment">+</button>
+                </div>
+                <p class="cart-product__price">Цена: <span>1000</span>р.</p>
+            </div>
+        </template>
+        <script type="module" src="JS/index.js"></script>
+    </body>
+</html>
