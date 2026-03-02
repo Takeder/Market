@@ -1,7 +1,7 @@
 import { loginOverlay } from "./constants";
 import { api } from "../../../api";
 import { getProducts } from "./product";
-import { setUserProfileCard } from "./user.";
+import { setUserProfileCard } from "./user";
 export function openLoginWindow() {
     loginOverlay.classList.add("overLay_visible");
 }

@@ -14,7 +14,7 @@ import {
     handleLoginSubmit,
     refreshAuthSession,
 } from "./login";
-import { profileOut, setUserProfileCard } from "./user.";
+import { profileOut, setUserProfileCard } from "./user";
 
 function setLoginUserBtn() {}
 

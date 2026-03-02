@@ -18,5 +18,6 @@ export const closeLoginBtn = loginOverlay.querySelector(".overLay__btnClose"); /
 export const loginForm = loginOverlay.querySelector(".loginForm"); //форма авторизации (логин)
 export const profileBtnOut = document.querySelector("#profileBtnOut"); //Кнопка профиля
 export const username = document.querySelector(".username"); //Имя пользователя в заголовке профиля
+export const userAvatar = document.querySelector(".user-avatar"); //Аватар пользователя
 
 //сохранение html эллементов в константы для последующей передачи в компоненты страницы
